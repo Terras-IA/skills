@@ -91,18 +91,18 @@ Narração com pronúncia cuidada, vídeo para YouTube e Shorts, banner, transcr
 **Pesquisa e conhecimento**: `terras-deep-research`, `terras-last30days`, `terras-x-ia`, `terras-linkedin-varredura`, `terras-linkedin-conhecimento`.
 Pesquisa com citação rastreada, o que circulou nos últimos 30 dias, o que saiu de IA no X e o feed do LinkedIn transformado em nota de conhecimento, com conferência na fonte primária e sem curtir nem comentar nada.
 
-**Desenvolvimento** — `terras-revisao-de-codigo`, `terras-security-review`, `terras-e2e-testing`, `terras-react-patterns`, `terras-postgres`, `terras-mcp-server`, `terras-database-migrations`, `terras-tech-debt`, `terras-standards`, `terras-zap`, `terras-analise-risco-si`, `terras-iso27001-soa`, `terras-registro-de-decisao`, `terras-postmortem`.
-Revisão pelo risco que a mudança cria, segurança e scan com o OWASP ZAP, risco de SI e Declaração de Aplicabilidade da ISO 27001, ADR, postmortem sem culpados, testes ponta a ponta, banco, migrations e o padrão de engenharia da casa.
+**Desenvolvimento** — `terras-revisao-de-codigo`, `terras-security-review`, `terras-e2e-testing`, `terras-react-patterns`, `terras-postgres`, `terras-mcp-server`, `terras-database-migrations`, `terras-tech-debt`, `terras-standards`, `terras-zap`, `terras-analise-risco-si`, `terras-iso27001-soa`, `terras-registro-de-decisao`, `terras-postmortem`, `terras-quiz`.
+Revisão pelo risco que a mudança cria, segurança e scan com o OWASP ZAP, risco de SI e Declaração de Aplicabilidade da ISO 27001, ADR, postmortem sem culpados, quiz socrático para conferir que você entendeu o PR antes de aprovar, testes ponta a ponta, banco, migrations e o padrão de engenharia da casa.
 
 ## O catálogo completo
 
 <!-- catalogo:inicio -->
 <!-- gerado por `npm run readme` a partir do catálogo — não edite à mão -->
 
-**148 skills instaláveis** entre as 159 deste repositório; as demais ficam fora do marketplace — 8 skills de processo do motor (`.nao-instalar`) e 3 skills ligadas a projeto de cliente (`marketplace-fora.json`).
+**149 skills instaláveis** entre as 160 deste repositório; as demais ficam fora do marketplace — 8 skills de processo do motor (`.nao-instalar`) e 3 skills ligadas a projeto de cliente (`marketplace-fora.json`).
 
 <details>
-<summary><b>Ver a lista completa (148 skills)</b></summary>
+<summary><b>Ver a lista completa (149 skills)</b></summary>
 
 | Skill | O que faz |
 |---|---|
@@ -215,6 +215,7 @@ Revisão pelo risco que a mudança cria, segurança e scan com o OWASP ZAP, risc
 | [`terras-prd`](skills/terras-prd) | PRD (documento de requisitos de produto): problema com evidência, métricas com linha de base, fora de escopo, requisitos MoSCoW com critério de aceite e perguntas… |
 | [`terras-prompt`](skills/terras-prompt) | Use ao criar, revisar, avaliar ou ajustar um PROMPT (texto para IA), não para executar a tarefa descrita. |
 | [`terras-qualificacao-icp-bant`](skills/terras-qualificacao-icp-bant) | Qualifica um lead a partir do que foi dito na conversa — orçamento, autoridade, necessidade e timing — separando o que o cliente afirmou do que o vendedor supôs,… |
+| [`terras-quiz`](skills/terras-quiz) | Quiz socrático que testa se o usuário entendeu algo que já existe (PR, código, doc, URL, conceito): uma pergunta por vez, nota em 4 partes e resumo dos pontos fracos. |
 | [`terras-react-patterns`](skills/terras-react-patterns) | Padrões de React 18/19: disciplina de hooks, fronteira entre server e client component, Suspense e error boundary, form actions, busca de dados, árvore de decisão… |
 | [`terras-react-testing`](skills/terras-react-testing) | Testes de componente React com React Testing Library, Vitest ou Jest, MSW para simular rede, asserções de acessibilidade com axe, e quando usar teste de componente… |
 | [`terras-redesign-existing-projects`](skills/terras-redesign-existing-projects) | Redesign de projeto existente: audita a UI atual, identifica padrões genéricos de IA e aplica padrão premium sem quebrar funcionalidade. |

@@ -2,7 +2,7 @@
 
 > **Arquivo gerado.** Rode `node scripts/manual.mjs` para regravar; não edite à mão.
 
-**159 skills** neste repositório: **148 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
+**160 skills** neste repositório: **149 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
 
 ## Instalar e usar
 
@@ -42,7 +42,7 @@ O script cria um link por skill em cada pasta de agente que já existir na máqu
 - [Financeiro e fiscal](#financeiro-e-fiscal) — 6 skills
 - [Comercial e vendas](#comercial-e-vendas) — 3 skills
 - [Gestão, processos e decisão](#gestão-processos-e-decisão) — 9 skills
-- [Desenvolvimento de software](#desenvolvimento-de-software) — 29 skills
+- [Desenvolvimento de software](#desenvolvimento-de-software) — 30 skills
 - [Design e front-end](#design-e-front-end) — 18 skills
 - [Mídia e apresentação](#mídia-e-apresentação) — 16 skills
 - [Pesquisa e radar](#pesquisa-e-radar) — 6 skills
@@ -733,6 +733,14 @@ Postmortem de incidente sem culpados: linha do tempo com horário, impacto medid
 `/plugin install terras-postmortem@terras` · v1.0.0
 
 Palavras-chave: `postmortem`, `post-mortem`, `pos-incidente`, `relatorio de incidente`, `rca`, `analise de incidente`, `blameless`, `sem culpados`, `incidente de producao`, `queda do site`, `indisponibilidade`, `mttr`, `licoes aprendidas de incidente`
+
+### terras-quiz
+
+Quiz socrático que testa se o usuário entendeu algo que já existe (PR, código, doc, URL, conceito): uma pergunta por vez, nota em 4 partes e resumo dos pontos fracos. Use para 'me testa sobre', 'quiz', 'entendi esse PR?'. Inglês: terras-treino-ingles. Ensinar do zero: terras-licao-interativa.
+
+`/plugin install terras-quiz@terras`
+
+Palavras-chave: `quiz`, `socratico`, `me testa`, `revisar pr`, `entender codigo`, `code review`, `recordacao ativa`, `active recall`, `socratic quiz`, `comprehension check`, `pull request`
 
 ### terras-react-patterns
 

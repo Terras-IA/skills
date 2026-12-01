@@ -2832,6 +2832,34 @@
       ]
     },
     {
+      "name": "terras-quiz",
+      "description": "Quiz socrático que testa se o usuário entendeu algo que já existe (PR, código, doc, URL, conceito): uma pergunta por vez, nota em 4 partes e resumo dos pontos fracos. Use para 'me testa sobre', 'quiz', 'entendi esse PR?'. Inglês: terras-treino-ingles. Ensinar do zero: terras-licao-interativa.",
+      "version": "1.0.0",
+      "source": "./skills/terras-quiz",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "category": "productivity",
+      "license": "MIT",
+      "author": {
+        "name": "Everton Lima"
+      },
+      "keywords": [
+        "quiz",
+        "socratico",
+        "me testa",
+        "revisar pr",
+        "entender codigo",
+        "code review",
+        "recordacao ativa",
+        "active recall",
+        "socratic quiz",
+        "comprehension check",
+        "pull request"
+      ]
+    },
+    {
       "name": "terras-react-patterns",
       "description": "Padrões de React 18/19: disciplina de hooks, fronteira entre server e client component, Suspense e error boundary, form actions, busca de dados, árvore de decisão de estado e composição acessível. Use ao escrever ou revisar componente React. React patterns.",
       "version": "1.0.0",

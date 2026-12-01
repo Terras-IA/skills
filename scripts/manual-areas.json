@@ -128,7 +128,8 @@
         "terras-standards",
         "terras-tech-debt",
         "terras-vercel",
-        "terras-vite"
+        "terras-vite",
+        "terras-quiz"
       ]
     },
     {
