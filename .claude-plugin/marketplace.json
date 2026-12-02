@@ -1020,6 +1020,37 @@
       ]
     },
     {
+      "name": "terras-drawio",
+      "description": "Diagrama draw.io editável (.drawio) em 52 tipos: arquitetura, fluxograma, sequência, ER, swimlane, Gantt, Sankey e gráficos, com checador e exportação PNG/SVG/PDF. Use para .drawio, diagrams.net ou converter Mermaid/PlantUML. Esboço à mão: terras-excalidraw. Draw.io diagrams.",
+      "version": "0.3.0",
+      "source": "./skills/terras-drawio",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "category": "productivity",
+      "license": "MIT",
+      "author": {
+        "name": "Everton Lima"
+      },
+      "keywords": [
+        "drawio",
+        "draw.io",
+        "diagrams.net",
+        "diagrama",
+        "arquitetura",
+        "fluxograma",
+        "sequencia",
+        "er",
+        "swimlane",
+        "gantt",
+        "sankey",
+        "mermaid",
+        "plantuml",
+        "confluence"
+      ]
+    },
+    {
       "name": "terras-e2e-testing",
       "description": "Testes end-to-end com Playwright: Page Object Model, configuração, integração com CI, artefatos (trace, vídeo, screenshot) e estratégia para teste instável. Use ao escrever teste Playwright, estruturar page objects ou consertar e2e flaky no CI. Playwright E2E testing.",
       "version": "1.0.0",
@@ -1179,7 +1210,7 @@
     },
     {
       "name": "terras-excalidraw",
-      "description": "Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental é da terras-mapa-mental.",
+      "description": "Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental: terras-mapa-mental; .drawio: terras-drawio.",
       "version": "1.0.0",
       "source": "./skills/terras-excalidraw",
       "strict": false,

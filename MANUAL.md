@@ -2,7 +2,7 @@
 
 > **Arquivo gerado.** Rode `node scripts/manual.mjs` para regravar; não edite à mão.
 
-**160 skills** neste repositório: **149 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
+**161 skills** neste repositório: **150 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
 
 ## Instalar e usar
 
@@ -44,7 +44,7 @@ O script cria um link por skill em cada pasta de agente que já existir na máqu
 - [Gestão, processos e decisão](#gestão-processos-e-decisão) — 9 skills
 - [Desenvolvimento de software](#desenvolvimento-de-software) — 30 skills
 - [Design e front-end](#design-e-front-end) — 18 skills
-- [Mídia e apresentação](#mídia-e-apresentação) — 16 skills
+- [Mídia e apresentação](#mídia-e-apresentação) — 17 skills
 - [Pesquisa e radar](#pesquisa-e-radar) — 6 skills
 - [IA, prompts e agentes](#ia-prompts-e-agentes) — 6 skills
 
@@ -1020,9 +1020,17 @@ Banners para redes sociais, anúncios, heros de site e impressão, com 22 estilo
 
 Palavras-chave: `banner`, `banners`, `anúncio`, `ads`, `social media`, `capa`, `header`, `criativo`, `print`
 
+### terras-drawio
+
+Diagrama draw.io editável (.drawio) em 52 tipos: arquitetura, fluxograma, sequência, ER, swimlane, Gantt, Sankey e gráficos, com checador e exportação PNG/SVG/PDF. Use para .drawio, diagrams.net ou converter Mermaid/PlantUML. Esboço à mão: terras-excalidraw. Draw.io diagrams.
+
+`/plugin install terras-drawio@terras` · v0.3.0
+
+Palavras-chave: `drawio`, `draw.io`, `diagrams.net`, `diagrama`, `arquitetura`, `fluxograma`, `sequencia`, `er`, `swimlane`, `gantt`, `sankey`, `mermaid`, `plantuml`, `confluence`
+
 ### terras-excalidraw
 
-Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental é da terras-mapa-mental.
+Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental: terras-mapa-mental; .drawio: terras-drawio.
 
 `/plugin install terras-excalidraw@terras`
 

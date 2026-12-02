@@ -1,6 +1,6 @@
 ---
 name: terras-excalidraw
-description: "Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental é da terras-mapa-mental."
+description: "Desenho Excalidraw editável: diagrama, esboço à mão, quadro branco, wireframe e PNG/SVG para post, slide ou documento. Use para diagrama editável, converter Mermaid ou reexportar .excalidraw. Mapa mental: terras-mapa-mental; .drawio: terras-drawio."
 keywords: [excalidraw, diagrama editavel, esboco, quadro branco, whiteboard, wireframe, fluxograma, png, svg, mermaid]
 license: MIT
 ---
@@ -18,6 +18,7 @@ texto, traça as setas entre as formas, liga tudo e aponta os defeitos.
 | Página HTML que explica um sistema, revisão de diff, deck | `terras-visual-explainer` |
 | Mermaid de ER, estado, C4, Gantt | `terras-visual-explainer` (o conversor só deixa editável flowchart, sequence e class; o resto vira imagem) |
 | Mapa mental (tema no centro, ramos) | `terras-mapa-mental`, que gera também o `.excalidraw` por este script |
+| Arquivo `.drawio`/diagrams.net, Confluence, diagrama técnico editorial (arquitetura, ER, Gantt, Sankey) | `terras-drawio` |
 | Desenho editável, visual de esboço, imagem para post | esta skill |
 
 ## Preparação (uma vez por máquina)

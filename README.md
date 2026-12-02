@@ -99,10 +99,10 @@ Revisão pelo risco que a mudança cria, segurança e scan com o OWASP ZAP, risc
 <!-- catalogo:inicio -->
 <!-- gerado por `npm run readme` a partir do catálogo — não edite à mão -->
 
-**149 skills instaláveis** entre as 160 deste repositório; as demais ficam fora do marketplace — 8 skills de processo do motor (`.nao-instalar`) e 3 skills ligadas a projeto de cliente (`marketplace-fora.json`).
+**150 skills instaláveis** entre as 161 deste repositório; as demais ficam fora do marketplace — 8 skills de processo do motor (`.nao-instalar`) e 3 skills ligadas a projeto de cliente (`marketplace-fora.json`).
 
 <details>
-<summary><b>Ver a lista completa (149 skills)</b></summary>
+<summary><b>Ver a lista completa (150 skills)</b></summary>
 
 | Skill | O que faz |
 |---|---|
@@ -147,6 +147,7 @@ Revisão pelo risco que a mudança cria, segurança e scan com o OWASP ZAP, risc
 | [`terras-design-system`](skills/terras-design-system) | Design tokens em três camadas (primitivo, semântico, componente), specs e estados de componente, variáveis CSS e tema Tailwind. |
 | [`terras-design-taste-frontend`](skills/terras-design-taste-frontend) | Anti-slop de frontend: lê o briefing, infere a direção de design e entrega landing page, portfólio ou redesign que não parece template. |
 | [`terras-design-taste-frontend-v1`](skills/terras-design-taste-frontend-v1) | Versão 1 legada da terras-design-taste-frontend, preservada para projetos que dependem do comportamento exato da v1. |
+| [`terras-drawio`](skills/terras-drawio) | Diagrama draw.io editável (.drawio) em 52 tipos: arquitetura, fluxograma, sequência, ER, swimlane, Gantt, Sankey e gráficos, com checador e exportação PNG/SVG/PDF. |
 | [`terras-e2e-testing`](skills/terras-e2e-testing) | Testes end-to-end com Playwright: Page Object Model, configuração, integração com CI, artefatos (trace, vídeo, screenshot) e estratégia para teste instável. |
 | [`terras-ebook`](skills/terras-ebook) | Cria e-book e audiolivro para vender: estrutura, diagramação EPUB e PDF A5, capa, ISBN, plataforma, royalties, preço e lançamento, e transforma acervo de YouTube… |
 | [`terras-educacao-corporativa`](skills/terras-educacao-corporativa) | Educação corporativa com 26 prompts guiados: estratégia de T&D, diagnóstico de necessidades, mapa de competências, trilhas, planos de aula e indicadores de impacto. |
