@@ -2,7 +2,7 @@
 
 > **Arquivo gerado.** Rode `node scripts/manual.mjs` para regravar; não edite à mão.
 
-**161 skills** neste repositório: **150 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
+**162 skills** neste repositório: **151 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
 
 ## Instalar e usar
 
@@ -37,7 +37,7 @@ O script cria um link por skill em cada pasta de agente que já existir na máqu
 
 ## Índice
 
-- [Conteúdo, marca e publicação](#conteúdo-marca-e-publicação) — 19 skills
+- [Conteúdo, marca e publicação](#conteúdo-marca-e-publicação) — 20 skills
 - [Pessoas, RH e carreira](#pessoas-rh-e-carreira) — 28 skills
 - [Financeiro e fiscal](#financeiro-e-fiscal) — 6 skills
 - [Comercial e vendas](#comercial-e-vendas) — 3 skills
@@ -161,6 +161,14 @@ Baixa texto e imagens de post do LinkedIn (link ou tema) e gera nota de conhecim
 `/plugin install terras-linkedin-conhecimento@terras`
 
 Palavras-chave: `linkedin`, `post`, `imagem`, `infográfico`, `texto`, `baixar`, `conhecimento`, `estudo`, `nota`, `lnkd.in`, `aprender`, `base de conhecimento`, `knowledge`
+
+### terras-linkedin-desempenho
+
+Mede os posts do LinkedIn de qualquer conta: coleta as páginas de análise, guarda histórico e explica impressões, alcance na e fora da rede, comentários, salvamentos, views de perfil e público. Use para relatório de desempenho ou para comparar posts.
+
+`/plugin install terras-linkedin-desempenho@terras`
+
+Palavras-chave: `linkedin`, `metricas`, `estatisticas`, `desempenho`, `impressoes`, `alcance`, `fora da rede`, `engajamento`, `salvamentos`, `comentarios`, `seguidores`, `publico`, `demografia`, `relatorio`, `diagnostico`, `analytics`
 
 ### terras-linkedin-metricas
 

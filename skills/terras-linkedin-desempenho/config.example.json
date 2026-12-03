@@ -1,0 +1,11 @@
+{
+  "diretorio": "~/linkedin/metricas",
+  "autor": "Seu Nome Como Aparece no LinkedIn",
+  "alvo": {
+    "descricao": "quem eu quero alcançar, em uma linha",
+    "senioridades": ["Sênior", "Senior", "Diretor", "Director"],
+    "localidades": ["Brasil", "Portugal"],
+    "cargos": ["Engenheiro de software", "Software Engineer"],
+    "setores": ["Desenvolvimento de software", "Software Development"]
+  }
+}
