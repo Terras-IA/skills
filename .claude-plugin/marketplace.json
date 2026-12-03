@@ -2112,6 +2112,39 @@
       ]
     },
     {
+      "name": "terras-linkedin-desempenho",
+      "description": "Mede os posts do LinkedIn de qualquer conta: coleta as páginas de análise, guarda histórico e explica impressões, alcance na e fora da rede, comentários, salvamentos, views de perfil e público. Use para relatório de desempenho ou para comparar posts.",
+      "version": "1.0.0",
+      "source": "./skills/terras-linkedin-desempenho",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "category": "productivity",
+      "license": "MIT",
+      "author": {
+        "name": "Everton Lima"
+      },
+      "keywords": [
+        "linkedin",
+        "metricas",
+        "estatisticas",
+        "desempenho",
+        "impressoes",
+        "alcance",
+        "fora da rede",
+        "engajamento",
+        "salvamentos",
+        "comentarios",
+        "seguidores",
+        "publico",
+        "demografia",
+        "relatorio",
+        "diagnostico",
+        "analytics"
+      ]
+    },
+    {
       "name": "terras-linkedin-metricas",
       "description": "Extrai, guarda e diagnostica as estatísticas dos posts do LinkedIn do usuário: impressões, alcance na e fora da rede, reações, salvamentos, seguidores e demografia. Use para analisar desempenho de post, comparar posts ou decidir o que repetir.",
       "version": "1.0.0",
