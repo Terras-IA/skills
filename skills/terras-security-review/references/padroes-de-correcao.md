@@ -1,29 +1,6 @@
----
-name: terras-security-review
-description: Checklist e padrões de segurança para código: autenticação, entrada do usuário, segredos, endpoints, pagamento e dados sensíveis, com anexo de infraestrutura em nuvem. Use ao mexer em login, input, segredo, rota nova ou fluxo sensível.
-keywords: [security review, revisao de seguranca, autenticacao, authentication, xss, sql injection, csrf, owasp, secrets, segredos]
-license: MIT
-homepage: https://github.com/affaan-m/ECC/tree/ef648e01899ba3e8dc6371642deaaf64b4477775/skills/security-review
----
+# Padrões de correção (exemplos de código)
 
-> Adaptada de `security-review` do [ECC](https://github.com/affaan-m/ECC) (MIT, © 2026 Affaan Mustafa). Licença em `references/LICENSE-ecc.txt`.
-
-
-# Security Review Skill
-
-This skill ensures all code follows security best practices and identifies potential vulnerabilities.
-
-## When to Activate
-
-- Implementing authentication or authorization
-- Handling user input or file uploads
-- Creating new API endpoints
-- Working with secrets or credentials
-- Implementing payment features
-- Storing or transmitting sensitive data
-- Integrating third-party APIs
-
-Para infraestrutura em nuvem (IAM, rede, storage, segredos de provedor), ver `references/cloud-infrastructure-security.md`.
+> Corpo da versão anterior desta skill, adaptado de `security-review` do [ECC](https://github.com/affaan-m/ECC) (MIT, © 2026 Affaan Mustafa; licença em `LICENSE-ecc.txt`). Exemplos em TypeScript/Next.js/Supabase para montar a correção de um achado; não é o checklist da revisão (esse fica em `checklists/`).
 
 ## Security Checklist
 
@@ -512,6 +489,5 @@ Before ANY production deployment:
 - [Supabase Security](https://supabase.com/docs/guides/auth)
 - [Web Security Academy](https://portswigger.net/web-security)
 
----
 
 **Remember**: Security is not optional. One vulnerability can compromise the entire platform. When in doubt, err on the side of caution.

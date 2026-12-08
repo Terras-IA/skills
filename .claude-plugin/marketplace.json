@@ -1665,6 +1665,34 @@
       ]
     },
     {
+      "name": "terras-humanizer-chat",
+      "description": "Reescreve rascunho de mensagem de WhatsApp ou chat na voz real do Everton (curta, minúscula, vc/q/pq, sem ponto final), aprendida das mensagens que ele digita no celular. Use para responder chat no jeito dele. Prosa, post ou e-mail: terras-humanizer. WhatsApp reply, chat voice.",
+      "version": "0.1.0",
+      "source": "./skills/terras-humanizer-chat",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "category": "productivity",
+      "license": "MIT",
+      "author": {
+        "name": "Everton Lima"
+      },
+      "keywords": [
+        "whatsapp",
+        "chat",
+        "mensagem",
+        "responder",
+        "voz do autor",
+        "estilo",
+        "humanizar chat",
+        "rascunho",
+        "chatwoot",
+        "TerrasIA Chat",
+        "informal"
+      ]
+    },
+    {
       "name": "terras-humanizer-dev",
       "description": "Variante da terras-humanizer que prioriza preservar a voz, as opiniões e o ritmo do autor, aceitando imperfeição natural. Só roda por chamada explícita (/terras-humanizer-dev); para humanizar texto, a padrão é a terras-humanizer. Author voice, natural prose.",
       "version": "1.0.0",
@@ -3170,8 +3198,8 @@
     },
     {
       "name": "terras-security-review",
-      "description": "Checklist e padrões de segurança para código: autenticação, entrada do usuário, segredos, endpoints de API, pagamento e dados sensíveis, com anexo de segurança de infraestrutura em nuvem. Use ao mexer em login, input, segredo, rota nova ou fluxo sensível. Security review checklist.",
-      "version": "1.0.0",
+      "description": "Revisão de segurança de código ou diff: pistas por regra, checklist por stack (PHP, .NET, Python, Node...), dependências e texto dirigido à IA, com achado em CWE, linha e correção. Use para revisar PR, login, input, segredo ou rota. Scan ZAP: terras-zap. Security review.",
+      "version": "2.0.0",
       "source": "./skills/terras-security-review",
       "strict": false,
       "skills": [
@@ -3185,14 +3213,15 @@
       "keywords": [
         "security review",
         "revisao de seguranca",
-        "autenticacao",
-        "authentication",
-        "xss",
-        "sql injection",
-        "csrf",
+        "auditoria de codigo",
+        "vulnerabilidade",
         "owasp",
-        "secrets",
-        "segredos"
+        "cwe",
+        "sql injection",
+        "xss",
+        "segredos",
+        "prompt injection",
+        "dependencias"
       ]
     },
     {

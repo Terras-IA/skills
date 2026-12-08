@@ -2,7 +2,7 @@
 
 > **Arquivo gerado.** Rode `node scripts/manual.mjs` para regravar; não edite à mão.
 
-**162 skills** neste repositório: **151 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
+**163 skills** neste repositório: **152 instaláveis** pelo marketplace, **8 de processo do motor** e **3 ligadas a projeto de cliente**.
 
 ## Instalar e usar
 
@@ -800,11 +800,11 @@ Palavras-chave: `revisao de codigo`, `revisar o codigo`, `revise o codigo`, `rev
 
 ### terras-security-review
 
-Checklist e padrões de segurança para código: autenticação, entrada do usuário, segredos, endpoints de API, pagamento e dados sensíveis, com anexo de segurança de infraestrutura em nuvem. Use ao mexer em login, input, segredo, rota nova ou fluxo sensível. Security review checklist.
+Revisão de segurança de código ou diff: pistas por regra, checklist por stack (PHP, .NET, Python, Node...), dependências e texto dirigido à IA, com achado em CWE, linha e correção. Use para revisar PR, login, input, segredo ou rota. Scan ZAP: terras-zap. Security review.
 
-`/plugin install terras-security-review@terras`
+`/plugin install terras-security-review@terras` · v2.0.0
 
-Palavras-chave: `security review`, `revisao de seguranca`, `autenticacao`, `authentication`, `xss`, `sql injection`, `csrf`, `owasp`, `secrets`, `segredos`
+Palavras-chave: `security review`, `revisao de seguranca`, `auditoria de codigo`, `vulnerabilidade`, `owasp`, `cwe`, `sql injection`, `xss`, `segredos`, `prompt injection`, `dependencias`
 
 ### terras-standards
 
@@ -1229,6 +1229,14 @@ Palavras-chave: `skill`, `skills`, `criar skill`, `skill factory`, `padrão terr
 ## Outras
 
 *Ainda sem área no manual: classifique cada uma em `scripts/manual-areas.json`.*
+
+### terras-humanizer-chat
+
+Reescreve rascunho de mensagem de WhatsApp ou chat na voz real do Everton (curta, minúscula, vc/q/pq, sem ponto final), aprendida das mensagens que ele digita no celular. Use para responder chat no jeito dele. Prosa, post ou e-mail: terras-humanizer. WhatsApp reply, chat voice.
+
+`/plugin install terras-humanizer-chat@terras` · v0.1.0
+
+Palavras-chave: `whatsapp`, `chat`, `mensagem`, `responder`, `voz do autor`, `estilo`, `humanizar chat`, `rascunho`, `chatwoot`, `TerrasIA Chat`, `informal`
 
 ### terras-linkedin-varredura
 
